@@ -1,0 +1,42 @@
+{
+  "name": "tienchuyen-scripts",
+  "version": "1.0.0",
+  "description": "Git worktree management scripts for Tien Chuyen Backend and Frontend teams",
+  "main": "index.js",
+  "bin": {
+    "tc-be": "./bin/tc-be.js",
+    "tc-fe": "./bin/tc-fe.js"
+  },
+  "scripts": {
+    "install-cli": "npm install -g .",
+    "test": "bash test-scripts.sh",
+    "postinstall": "echo '\n✅ Installation complete!\n\nNext steps:\n  tc-be --help\n  tc-fe --help\n'"
+  },
+  "keywords": [
+    "git",
+    "worktree",
+    "devops",
+    "workflow",
+    "react-native",
+    "cloudflare-workers"
+  ],
+  "author": "Tien Chuyen Team - Ninh Hung",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "enquirer": "^2.4.1",
+    "ora": "^5.4.1",
+    "simple-git": "^3.21.0",
+    "table": "^6.8.1",
+    "boxen": "^5.1.2",
+    "fs-extra": "^11.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com-ninhhung.ciec:Ninh-Hung/tienchuyen-scripts.git"
+  }
+}
